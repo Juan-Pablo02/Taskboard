@@ -4,13 +4,23 @@ Quadro kanban simples feito em C# com Windows Forms para a matéria de Clean Cod
 
 Com ele dá para criar, editar, excluir e mover tarefas entre as colunas Pendentes, Em andamento e Concluídas, além de buscar e filtrar tarefas. Quando uma tarefa está atrasada ou vence até amanhã, aparece uma notificação do Windows.
 
-## Como rodar
+## Como executar
 
-Abrir o `Taskboard.sln` no Visual Studio 2022 e apertar F5 (precisa de Windows 10 ou mais novo).
+Pelo executável (mais fácil):
 
-## Organização
+1. Abrir a pasta `Executavel`.
+2. Dar dois cliques em `Taskboard.exe`. Não precisa instalar nada.
 
-O código está dividido em quatro pastas:
+Precisa de Windows 10 ou mais novo, 64 bits. Se o Windows mostrar o aviso do SmartScreen, clicar em "Mais informações" e depois em "Executar assim mesmo".
+
+Pelo código:
+
+1. Abrir o `Taskboard.sln` no Visual Studio 2022 (com a carga de trabalho "Desenvolvimento para desktop com .NET").
+2. Apertar F5.
+
+## Onde está o código
+
+O código-fonte fica em `src/Taskboard`, dividido em quatro pastas:
 
 - `Domain`: as tarefas, colunas e o quadro.
 - `Services`: as regras do sistema, como mover tarefas, filtrar e lembrar prazos.
