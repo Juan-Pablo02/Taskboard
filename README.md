@@ -1,8 +1,8 @@
 # Taskboard
 
-Quadro kanban simples feito em C# com Windows Forms para a matéria de Clean Code.
+Quadro kanban feito em C# com Windows Forms para a matéria de Clean Code, no instituto INFNET.
 
-Com ele dá para criar, editar, excluir e mover tarefas entre as colunas Pendentes, Em andamento e Concluídas, além de buscar e filtrar tarefas. Quando uma tarefa está atrasada ou vence até amanhã, aparece uma notificação do Windows.
+Com ele dá para criar, editar, excluir e mover tarefas entre as colunas Pendentes, Em andamento e Concluídas, além de buscar e filtrar tarefas. Quando uma tarefa está atrasada ou vence até amanhã, aparece uma notificação do Windows. O intuito é ser um quadro simples, com uma interface leve e que não demore para abrir, nem que encha a tela de pop-ups ou links externos, ou distrações.
 
 ## Como executar
 
